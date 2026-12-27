@@ -1,23 +1,23 @@
 # e-paper-firmware
 
-This project’s goal is to run on an ESP32-C3 and show images on an e-paper screen, while providing a reusable firmware foundation for the display pipeline and related custom components.
+This project’s goal is to run on an ESP32-S3 and show images on an e-paper screen, while providing a reusable firmware foundation for the display pipeline and related custom components.
 
-## Project setup (ESP-IDF + ESP32-C3)
+## Project setup (ESP-IDF + ESP32-S3)
 
-This repository is structured as a standard ESP-IDF project targeting **ESP32-C3**.
+This repository is structured as a standard ESP-IDF project targeting **ESP32-S3**.
 
 ### Prerequisites
 
 - ESP-IDF installed and exported in your shell
 - Python environment set up per ESP-IDF instructions
-- A connected ESP32-C3 board
+- A connected ESP32-S3 board
 
 ### Build, flash, and monitor
 
 From the repository root:
 
 ```bash
-idf.py set-target esp32c3
+idf.py set-target esp32s3
 idf.py build
 idf.py -p <PORT> flash monitor
 ```
